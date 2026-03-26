@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Store</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+</head>
+<body class="bg-gray-100">
+
+  <!-- Navbar -->
+  <nav class="bg-black shadow-md fixed z-50 w-full">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      
+      <div class="flex items-center gap-3">
+        <h1 class="text-2xl font-bold text-yellow-400 tracking-wide">
+          TimeZone
+        </h1>
+        <span class="text-xs bg-yellow-400/20 text-yellow-400 px-3 py-1 rounded-full">
+          Watch Store
+        </span>
+      </div>
+
+      <!-- Links -->
+      <ul class="flex items-center gap-8">
+          <li>
+          <a href="#" class="text-gray-300 hover:text-yellow-400 focus:text-yellow-400 border-b-2 border-transparent focus:border-yellow-400 pb-1 transition duration-300">
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="#" class="text-gray-300 hover:text-yellow-400 focus:text-yellow-400 border-b-2 border-transparent focus:border-yellow-400 pb-1 transition duration-300">
+            Collection
+          </a>
+        </li>
+        <li>
+          <a href="#" class="text-gray-300 hover:text-yellow-400 focus:text-yellow-400 border-b-2 border-transparent focus:border-yellow-400 pb-1 transition duration-300">
+            Brands
+          </a>
+        </li>
+        <li>
+          <a href="#" class="text-gray-300 hover:text-yellow-400 focus:text-yellow-400 border-b-2 border-transparent focus:border-yellow-400 pb-1 transition duration-300">
+            New Arrivals
+          </a>
+        </li>
+         <li>
+          <a href="#" class="text-gray-300 hover:text-yellow-400 focus:text-yellow-400 border-b-2 border-transparent focus:border-yellow-400 pb-1 transition duration-300">
+            Contact
+          </a>
+        </li>
+      </ul>
+
+      <!-- Button -->
+      <button class="bg-yellow-400 text-black px-5 py-2 rounded-lg font-semibold hover:bg-yellow-500 transition duration-300">
+        Shop Now
+      </button>
+
+    </div>
+  </nav>
+<section class="bg-cover bg-center h-screen relative bg-black">
+  <div class="bg-black/50 w-full h-full flex items-center">
+    <div class="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-8">
+      
+      <!-- Left Text Content -->
+      <div class="text-white space-y-6 max-w-xl">
+        <h1 class="text-5xl font-extrabold">
+          Discover Timeless Elegance<br>
+          With Premium Watches
+        </h1>
+        <p class="text-lg text-gray-200">
+          Explore our exclusive collection of luxury timepieces that define style, precision, and prestige.
+        </p>
+
+        <!-- Features Row -->
+        <div class="flex flex-wrap gap-6 mt-4">
+          <div class="flex items-center gap-2">
+            <div class="flex-shrink-0 bg-yellow-400 p-2 rounded-full">
+              <svg class="w-4 h-4 text-black" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                 <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+            </div>
+            <span class="text-gray-200 text-sm">Authentic Luxury</span>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <div class="flex-shrink-0 bg-yellow-400 p-2 rounded-full">
+              <svg class="w-4 h-4 text-black" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+            </div>
+            <span class="text-gray-200 text-sm">Free Worldwide Shipping</span>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <div class="flex-shrink-0 bg-yellow-400 p-2 rounded-full">
+              <svg class="w-4 h-4 text-black" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+               </div>
+            <span class="text-gray-200 text-sm">1-Year Warranty</span>
+          </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex gap-4 mt-6">
+          <a href="#collection" class="bg-yellow-400 text-black px-6 py-3 rounded-lg font-semibold hover:bg-yellow-500 transition">
+            Shop Collection
+          </a>
+          <a href="#about" class="border border-yellow-400 text-yellow-400 px-6 py-3 rounded-lg hover:bg-yellow-400 hover:text-black transition">
+            Learn More
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Hero Image -->
+      <div class="hidden lg:block">
+        <img src="https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg" alt="Luxury Watch" class="rounded-3xl shadow-xl">
+      </div>
+       </div>
+  </div>
+  <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 bg-white shadow-lg px-6 py-4 rounded-xl flex items-center gap-4">
+    <div class="text-black font-bold text-xl">+1,200</div>
+    <div class="text-gray-600 text-sm">Satisfied Customers</div>
+  </div>
+
+</section>
+<!-- /////////////////////////////////////////////////////// -->
+ <!-- Section -->
+  <section class="relative h-screen flex items-center justify-center text-center">
+
+    <!-- Background Image -->
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1518546305927-5a555bb7020d"
+           class="w-full h-full object-cover opacity-40">
+    </div>
+
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-black/70"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 px-6">
+
+      <h1 class="text-4xl md:text-6xl font-bold mb-4 tracking-wide">
+        Luxury Watches Collection
+      </h1>
+
+            <p class="text-gray-300 text-lg md:text-xl max-w-2xl mx-auto">
+        Discover timeless elegance and precision craftsmanship in every piece.
+      </p>
+      <br>
+    
+      <div class="w-20 h-1 bg-yellow-500 mx-auto mb-6"></div>
+
+    
+    </div>
+
+  </section>
+  <br>
+  <!-- Services / Features Section -->
+<section class="bg-black py-16 px-6">
+  <div class="max-w-6xl mx-auto text-center">
+
+    <!-- Title -->
+    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">
+      Our Watch Services
+    </h2>
+
+    <div class="w-16 h-1 bg-yellow-500 mx-auto mb-10"></div>
+
+    <!-- Cards -->
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div class="bg-gray-900 p-6 rounded-2xl shadow-lg transform transition duration-300 hover:-translate-y-3 hover:shadow-yellow-500/20">
+
+        <!-- Icon -->
+        <div class="text-yellow-500 text-4xl mb-4"><i class="fa-solid fa-stopwatch cursor-pointer"></i></div>
+
+        <h3 class="text-xl font-semibold mb-4 text-white">
+          Premium Quality
+        </h3>
+
+        <ul class="text-gray-300 space-y-2 text-left">
+          <li>✔ High-end materials</li>
+          <li>✔ Precision craftsmanship</li>
+          <li>✔ Long-lasting durability</li>
+        </ul>
+
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-gray-900 p-6 rounded-2xl shadow-lg transform transition duration-300 hover:-translate-y-3 hover:shadow-yellow-500/20">
+
+        <!-- Icon -->
+        <div class="text-yellow-500 text-4xl mb-4"><i class="fa-regular fa-gem cursor-pointer"></i></div>
+
+        <h3 class="text-xl font-semibold mb-4 text-white">
+          Luxury Design
+        </h3>
+
+        <ul class="text-gray-300 space-y-2 text-left">
+          <li>✔ Elegant styles</li>
+          <li>✔ Modern & classic options</li>
+          <li>✔ Unique collections</li>
+        </ul>
+
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-gray-900 p-6 rounded-2xl shadow-lg transform transition duration-300 hover:-translate-y-3 hover:shadow-yellow-500/20">
+
+        <!-- Icon -->
+        <div class="text-yellow-500 text-4xl mb-4"><i class="fa-solid fa-screwdriver-wrench cursor-pointer"></i></div>
+
+        <h3 class="text-xl font-semibold mb-4 text-white">
+          Expert Service
+        </h3>
+
+        <ul class="text-gray-300 space-y-2 text-left">
+          <li>✔ Warranty included</li>
+          <li>✔ Professional support</li>
+          <li>✔ Fast delivery</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!-- /////////////////////////////////////////////////////////////// -->
+<!-- Stats Section -->
+<section class="bg-black py-16">
+
+  <div class="max-w-6xl mx-auto flex flex-wrap justify-between items-center text-center gap-8 px-6">
+
+    <!-- Item 1 -->
+    <div class="flex-1 min-w-[150px]">
+      <h3 class="text-3xl md:text-4xl font-bold text-yellow-500">
+        +500
+      </h3>
+      <p class="text-gray-300 mt-2">
+        Clients Worldwide
+      </p>
+    </div>
+
+    <!-- Item 2 -->
+    <div class="flex-1 min-w-[150px]">
+      <h3 class="text-3xl md:text-4xl font-bold text-yellow-500">
+        +1200
+      </h3>
+      <p class="text-gray-300 mt-2">
+        Watches Sold
+      </p>
+    </div>
+
+    <!-- Item 3 -->
+    <div class="flex-1 min-w-[150px]">
+      <h3 class="text-3xl md:text-4xl font-bold text-yellow-500">
+        +10
+      </h3>
+      <p class="text-gray-300 mt-2">
+        Years Experience
+      </p>
+    </div>
+
+    <!-- Item 4 -->
+    <div class="flex-1 min-w-[150px]">
+      <h3 class="text-3xl md:text-4xl font-bold text-yellow-500">
+        +24
+      </h3>
+      <p class="text-gray-300 mt-2">
+        Support Hours
+      </p>
+    </div>
+
+  </div>
+
+</section>
+<!-- ///////////////////////////////////////////////////////////////////// -->
+ <!-- Section Title -->
+<div class="text-center py-16 bg-black px-6">
+
+  <!-- Main Title -->
+  <h2 class="text-3xl md:text-5xl font-bold text-white tracking-wide">
+    Our Creative Team
+  </h2>
+
+  <!-- Golden Line -->
+  <div class="w-20 h-1 bg-yellow-500 mx-auto mt-4 mb-6"></div>
+
+  <!-- Second Title  -->
+  <h3 class="text-lg md:text-xl text-yellow-500 font-medium mb-4">
+    Meet the Experts Behind Our Luxury Watch Collections
+  </h3>
+  <!-- /////////////////////////////////////////////////////////////////// -->
+<!-- Team Cards Section -->
+<section class="bg-black py-16 px-6">
+
+  <div class="max-w-6xl mx-auto flex flex-wrap gap-8 justify-center">
+
+    <!-- Card -->
+    <div class="group relative flex-1 min-w-[220px] max-w-[250px] bg-gray-900 rounded-2xl overflow-hidden text-center p-6 transform transition duration-300 hover:-translate-y-3 hover:shadow-yellow-500/20">
+
+      <!-- Background Icon -->
+       <div class="text-9xl text-white/10 mb-4">
+    <i class="fa-solid fa-user"></i>
+  </div>
+
+      <!-- Content -->
+      <div class="relative z-10">
+        <h3 class="text-white text-lg font-semibold">
+          Ahmed Hassan
+        </h3>
+        <p class="text-yellow-500 text-sm mb-2">
+          Watch Designer
+        </p>
+        <p class="text-gray-400 text-sm">
+          Expert in luxury watch design with over 8 years of experience in crafting elegant timepieces.
+        </p>
+      </div>
+
+      <!-- Social Icons -->
+      <div class="absolute inset-0 flex items-center justify-center gap-4 bg-black/80 opacity-0 group-hover:opacity-100 transition duration-300">
+
+        <a href="#" class="text-white text-xl hover:text-yellow-500"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" class="text-white text-xl hover:text-yellow-500"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" class="text-white text-xl hover:text-yellow-500"><i class="fa-brands fa-linkedin"></i></a>
+
+      </div>
+
+    </div>
+
+
+    <!-- Card 2 -->
+    <div class="group relative flex-1 min-w-[220px] max-w-[250px] bg-gray-900 rounded-2xl overflow-hidden text-center p-6 transform transition duration-300 hover:-translate-y-3 hover:shadow-yellow-500/20">
+       <div class="text-9xl text-white/10 mb-4">
+    <i class="fa-solid fa-user"></i>
+  </div>
+      <div class="relative z-10">
+        <h3 class="text-white text-lg font-semibold">Sara Ali</h3>
+        <p class="text-yellow-500 text-sm mb-2">Marketing Manager</p>
+        <p class="text-gray-400 text-sm">
+         Specialized in marketing luxury products and building a strong brand identity.
+        </p>
+      </div>
+      <div class="absolute inset-0 flex items-center justify-center gap-4 bg-black/80 opacity-0 group-hover:opacity-100 transition duration-300">
+        <a href="#" class="text-white text-xl hover:text-yellow-500"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" class="text-white text-xl hover:text-yellow-500"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" class="text-white text-xl hover:text-yellow-500"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="group relative flex-1 min-w-[220px] max-w-[250px] bg-gray-900 rounded-2xl overflow-hidden text-center p-6 transform transition duration-300 hover:-translate-y-3 hover:shadow-yellow-500/20">
+       <div class="text-9xl text-white/10 mb-4">
+    <i class="fa-solid fa-user"></i>
+  </div>
+      <div class="relative z-10">
+        <h3 class="text-white text-lg font-semibold">Omar Khaled</h3>
+        <p class="text-yellow-500 text-sm mb-2">Sales Specialist</p>
+        <p class="text-gray-400 text-sm">
+          Experienced in customer service and helping clients choose the perfect watch.
+        </p>
+      </div>
+      <div class="absolute inset-0 flex items-center justify-center gap-4 bg-black/80 opacity-0 group-hover:opacity-100 transition duration-300">
+        <a href="#" class="text-white text-xl hover:text-yellow-500"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" class="text-white text-xl hover:text-yellow-500"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" class="text-white text-xl hover:text-yellow-500"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="group relative flex-1 min-w-[220px] max-w-[250px] bg-gray-900 rounded-2xl overflow-hidden text-center p-6 transform transition duration-300 hover:-translate-y-3 hover:shadow-yellow-500/20">
+       <div class="text-9xl text-white/10 mb-4">
+    <i class="fa-solid fa-user"></i>
+  </div>
+      <div class="relative z-10">
+        <h3 class="text-white text-lg font-semibold">Mona Ibrahim</h3>
+        <p class="text-yellow-500 text-sm mb-2">Customer Support</p>
+        <p class="text-gray-400 text-sm">
+          Dedicated to providing fast and reliable support for all customers.
+        </p>
+      </div>
+      <div class="absolute inset-0 flex items-center justify-center gap-4 bg-black/80 opacity-0 group-hover:opacity-100 transition duration-300">
+        <a href="#" class="text-white text-xl hover:text-yellow-500"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" class="text-white text-xl hover:text-yellow-500"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" class="text-white text-xl hover:text-yellow-500"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+<!-- ///////////////////////////////////////////////////////////////////////// -->
+ <!-- Contact Section -->
+<section class="max-w-6xl mx-auto px-6 py-16 flex flex-col md:flex-row gap-6 h-screen">
+
+  <!--  Contact Form -->
+  <div class="flex-1 bg-gray-900 border border-yellow-500 rounded-2xl p-8 flex flex-col gap-6">
+    <h2 class="text-2xl font-bold text-white mb-4 text-left">
+      Contact Us
+    </h2>
+
+    <!-- Form Fields -->
+    <form class="flex flex-col gap-4">
+      <!-- First Name -->
+      <input type="text" placeholder="First Name"
+             class="w-full p-3 rounded border border-gray-600 bg-gray-800 text-white focus:border-yellow-500 focus:ring-1 focus:ring-yellow-500 outline-none transition">
+
+      <!-- Email Address -->
+      <input type="email" placeholder="Email Address"
+             class="w-full p-3 rounded border border-gray-600 bg-gray-800 text-white focus:border-yellow-500 focus:ring-1 focus:ring-yellow-500 outline-none transition">
+
+      <!-- Your Message -->
+      <textarea placeholder="Your Message"
+                class="w-full p-4 rounded border border-gray-600 bg-gray-800 text-white h-32 resize-none focus:border-yellow-500 focus:ring-1 focus:ring-yellow-500 outline-none transition"></textarea>
+
+      <!-- Send Button -->
+      <button type="submit"
+              class="w-full bg-yellow-500 text-black font-bold py-3 rounded hover:bg-yellow-400 transition">
+        Send
+      </button>
+    </form>
+  </div>
+
+  <!--  Contact Information -->
+  <div class="flex-1 bg-gray-800 rounded-2xl p-8 flex flex-col gap-6">
+    <h2 class="text-2xl font-bold text-white mb-4 text-left">
+      Contact Information
+    </h2>
+
+    <!-- Address -->
+    <div class="flex items-start gap-3">
+      <span class="text-2xl text-red-500"><i class="fa-solid fa-location-dot cursor-pointer"></i></span>
+      <div class="flex flex-col text-gray-300">
+        <span class="font-semibold">Address</span>
+        <span>Egypt, Cairo</span>
+      </div>
+    </div>
+
+    <!-- Phone -->
+    <div class="flex items-start gap-3">
+      <span class="text-2xl cursor-pointer">📞</span>
+      <div class="flex flex-col text-gray-300">
+        <span class="font-semibold">Phone</span>
+        <span>+20 123 456 789</span>
+      </div>
+    </div>
+
+    <!-- Email -->
+    <div class="flex items-start gap-3">
+      <span class="text-2xl cursor-pointer">📧</span>
+      <div class="flex flex-col text-gray-300">
+        <span class="font-semibold">Gmail</span>
+        <span>info@example.com</span>
+      </div>
+    </div>
+
+  <!-- Logo Box-->
+  <div class="mt-8 w-full h-40 bg-gray-700 rounded-xl flex items-center justify-center">
+    <!-- Logo Example -->
+    <span class="text-yellow-500 text-4xl font-bold">🕒</span>
+  </div>
+
+</div>
+  </div>
+  <footer class="bg-gray-900 py-6 ">
+  <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+     <!-- Copyright Right -->
+    <div class="text-gray-400 text-sm md:text-right">
+      © 2026 YourCompany. All rights reserved.
+    </div>
+
+    <!-- Social Icons Left -->
+    <div class="flex items-center gap-6">
+      <a href="#" class="text-white text-2xl hover:text-yellow-500 transition">
+        <i class="fa-brands fa-facebook"></i>
+      </a>
+      <a href="#" class="text-white text-2xl hover:text-yellow-500 transition">
+        <i class="fa-brands fa-twitter"></i>
+      </a>
+      <a href="#" class="text-white text-2xl hover:text-yellow-500 transition">
+        <i class="fa-brands fa-linkedin"></i>
+      </a>
+      <a href="#" class="text-white text-2xl hover:text-yellow-500 transition">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+    </div>
+
+    
+
+  </div>
+</footer>
+
+</section>
+<!-- //////////////////////////////////////////////////////////////////////////// -->
+
+    
+</body>
+</html>
